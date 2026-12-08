@@ -2,9 +2,6 @@
 
 ## Information pursuant to § 5 DDG (German Digital Services Act / Digitale-Dienste-Gesetz)
 
-Alfred Schenkel und [entfernt] GbR (civil law partnership under § 705 BGB)
-
-**Partners:**
 Alfred Schenkel
 Bogenstraße 30
 47799 Krefeld
@@ -16,8 +13,7 @@ Germany
 
 ## Responsible for content pursuant to § 18 (2) MStV (German Interstate Media Treaty)
 
-Alfred Schenkel and [removed]
-(represented by Alfred Schenkel)
+Alfred Schenkel
 Bogenstraße 30
 47799 Krefeld
 Germany
@@ -58,4 +54,4 @@ Machine-readable contact: [/.well-known/security.txt](https://devmacobu.github.i
 
 ---
 
-*As of: March 2026*
+*As of: December 2026*

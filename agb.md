@@ -1,8 +1,6 @@
 # Allgemeine Geschäftsbedingungen (AGB) — Macobu
 
 **Anbieter:**
-Alfred Schenkel und [entfernt] GbR
-
 Alfred Schenkel
 Bogenstraße 30
 47799 Krefeld
@@ -10,7 +8,7 @@ Deutschland
 
 E-Mail: support@macobu.de
 
-**Letzte Aktualisierung:** März 2026
+**Letzte Aktualisierung:** Dezember 2026
 
 ---
 
@@ -389,10 +387,10 @@ Sollten einzelne Bestimmungen dieser AGB ganz oder teilweise unwirksam oder undu
 
 Bei Fragen zu diesen AGB wende dich bitte an:
 
-Alfred Schenkel und [entfernt] GbR
+Alfred Schenkel
 E-Mail: support@macobu.de
 
 ---
 
-*Stand: März 2026*
+*Stand: Dezember 2026*
 *Diese AGB gelten für die mobile App Macobu (iOS und Android).*

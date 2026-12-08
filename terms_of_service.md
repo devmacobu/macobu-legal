@@ -1,8 +1,6 @@
 # Terms of Service — Macobu
 
 **Provider:**
-Alfred Schenkel und [entfernt] GbR (civil law partnership under § 705 BGB)
-
 Alfred Schenkel
 Bogenstraße 30
 47799 Krefeld
@@ -10,7 +8,7 @@ Germany
 
 E-Mail: support@macobu.de
 
-**Last updated:** March 2026
+**Last updated:** December 2026
 
 ---
 
@@ -387,10 +385,10 @@ Should any provision of these Terms be or become wholly or partially invalid or 
 
 For questions regarding these Terms, please contact:
 
-Alfred Schenkel und [entfernt] GbR
+Alfred Schenkel
 E-Mail: support@macobu.de
 
 ---
 
-*As of: March 2026*
+*As of: December 2026*
 *These Terms of Service apply to the Macobu mobile app (iOS and Android).*

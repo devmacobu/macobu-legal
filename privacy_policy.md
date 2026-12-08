@@ -1,8 +1,6 @@
 # Privacy Policy — Macobu
 
 **Controller:**
-Alfred Schenkel und [entfernt] GbR (civil law partnership under § 705 BGB)
-
 Alfred Schenkel
 Bogenstraße 30
 47799 Krefeld
@@ -10,7 +8,7 @@ Germany
 
 E-Mail: support@macobu.de
 
-**Last updated:** March 2026
+**Last updated:** December 2026
 
 ---
 
@@ -328,7 +326,7 @@ No automated decision-making with legal effect within the meaning of Art. 22 GDP
 
 If you have questions about data protection or wish to exercise your rights, please contact:
 
-Alfred Schenkel und [entfernt] GbR
+Alfred Schenkel
 E-Mail: support@macobu.de
 
 Requests are handled free of charge and within one month (Art. 12(3) GDPR).

@@ -2,9 +2,6 @@
 
 ## Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)
 
-Alfred Schenkel und [entfernt] GbR
-
-**Gesellschafter:**
 Alfred Schenkel
 Bogenstraße 30
 47799 Krefeld
@@ -16,8 +13,7 @@ Deutschland
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-Alfred Schenkel und [entfernt]
-(vertreten durch Alfred Schenkel)
+Alfred Schenkel
 Bogenstraße 30
 47799 Krefeld
 Deutschland
@@ -58,4 +54,4 @@ Maschinenlesbare Kontaktinformationen: [/.well-known/security.txt](https://devma
 
 ---
 
-*Stand: März 2026*
+*Stand: Dezember 2026*

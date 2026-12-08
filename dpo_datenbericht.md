@@ -1,8 +1,8 @@
 # Datenschutz-Informationsbericht — Macobu
 ## Für die Datenschutzbeauftragte zur Prüfung
 
-**Erstellt von:** Alfred Schenkel und [entfernt] GbR
-**Datum:** März 2026
+**Erstellt von:** Alfred Schenkel
+**Datum:** März 2026 (aktualisiert: Dezember 2026)
 **Zweck:** Vollständige Übersicht über alle Datenverarbeitungen der App Macobu zur datenschutzrechtlichen Prüfung
 
 ---
@@ -21,8 +21,8 @@
 
 **Technische Plattform:** Supabase (PostgreSQL-Datenbank, Authentifizierung, serverseitige Funktionen) auf EU-Servern in Frankfurt am Main (Region eu-central-1).
 
-**Verantwortliche (gemeinsam Verantwortliche nach Art. 26 DSGVO):**
-Alfred Schenkel und [entfernt] GbR
+**Verantwortlicher (Art. 4 Nr. 7 DSGVO):**
+Alfred Schenkel
 support@macobu.de
 
 ---
@@ -370,7 +370,7 @@ Die Lieferadresse ist ein besonders schutzwürdiges personenbezogenes Datum (Woh
 ## 9. Kontakt
 
 **Für Datenschutzanfragen:**
-Alfred Schenkel und [entfernt] GbR
+Alfred Schenkel
 E-Mail: support@macobu.de
 
 **Zuständige Aufsichtsbehörde:**
@@ -380,4 +380,4 @@ https://www.ldi.nrw.de
 
 ---
 
-*Dieser Bericht fasst alle Datenverarbeitungen der App Macobu zusammen und richtet sich an Datenschutzfachleute zur Überprüfung. Er ist kein öffentlich zugängliches Dokument. Stand: März 2026.*
+*Dieser Bericht fasst alle Datenverarbeitungen der App Macobu zusammen und richtet sich an Datenschutzfachleute zur Überprüfung. Er ist kein öffentlich zugängliches Dokument. Stand: Dezember 2026.*

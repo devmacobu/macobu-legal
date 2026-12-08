@@ -1,8 +1,6 @@
 # Datenschutzerklärung — Macobu
 
-**Verantwortliche:**
-Alfred Schenkel und [entfernt] GbR
-
+**Verantwortlicher:**
 Alfred Schenkel
 Bogenstraße 30
 47799 Krefeld
@@ -10,7 +8,7 @@ Deutschland
 
 E-Mail: support@macobu.de
 
-**Letzte Aktualisierung:** März 2026
+**Letzte Aktualisierung:** Dezember 2026
 
 ---
 
@@ -327,7 +325,7 @@ Es findet keine automatisierte Entscheidungsfindung mit Rechtswirkung im Sinne v
 
 Bei Fragen zum Datenschutz oder zur Ausübung deiner Rechte wende dich bitte an:
 
-Alfred Schenkel und [entfernt] GbR
+Alfred Schenkel
 E-Mail: support@macobu.de
 
 Anfragen werden kostenlos und innerhalb von einem Monat beantwortet (Art. 12 Abs. 3 DSGVO).
