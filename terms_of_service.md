@@ -129,7 +129,7 @@ The platform enforces this requirement technically via an automated content chec
 
 ### 5.6 Tracking Number
 
-(10) By entering and submitting a tracking number to the trade partner, the shipment is considered bindingly confirmed. Cancellation of the trade is not possible from this point onwards.
+(10) By entering and submitting a tracking number to the trade partner, the shipment is considered bindingly confirmed. Cancellation of the trade is not possible from this point onwards. The tracking number must be the number assigned by the shipping carrier to the actual shipment. An invented or third-party tracking number is a breach of these Terms and may lead to the suspension of the account.
 
 ### 5.7 Cancellation
 
@@ -156,22 +156,24 @@ The platform enforces this requirement technically via an automated content chec
 (3) Buttons are internal platform credits with no monetary value. They cannot be purchased, sold or transferred to other users. Buttons are credited exclusively through the following events:
 
 1. **Initial credit:** Every new user automatically receives one (1) button, 12 hours after account creation.
-2. **Tier milestones:** Upon first unlocking the "Story Hunter", "Connoisseur" and "Macobu Legend" tiers, one (1) additional button is credited per milestone. Each milestone can only credit a button once.
+2. **Tier milestones:** Upon first unlocking the "Story Hunter", "Connoisseur" and "Macobu Legend" tiers, one (1) additional button is credited per milestone. Each milestone can only credit a button once. Only completed trades with different trading partners count towards the tiers; several trades with the same user count once.
 3. **As offering user in a Button Exchange:** User B receives one (1) button after successful completion of a Button Exchange.
 
 ### 5a.3 Use and Freezing of Buttons
 
-(4) A button is frozen when User A initiates a Button Exchange request (status "credits_pending") and is finally deducted only after both parties confirm receipt.
+(4) A button is frozen when User A initiates a Button Exchange request (status "credits_pending") and is finally deducted only after User A confirms receipt.
 
 (5) If a Button Exchange is declined or cancelled before completion, the frozen button is automatically refunded to User A.
 
+(6) If User A reports that a shipped Macobu has not arrived, the button remains frozen until the matter has been resolved. The Provider resolves the case individually and either refunds the button to User A or books the trade as completed. There is no automatic refund.
+
 ### 5a.4 No Monetary Value, No Refund Entitlement
 
-(6) Buttons have no monetary value. There is no entitlement to payout, exchange, transfer or compensation for buttons — whether during ongoing operations, upon account deletion, termination of the usage agreement, or discontinuation of the platform.
+(7) Buttons have no monetary value. There is no entitlement to payout, exchange, transfer or compensation for buttons — whether during ongoing operations, upon account deletion, termination of the usage agreement, or discontinuation of the platform.
 
 ### 5a.5 Transaction Log
 
-(7) Every button transaction (credit, debit, freeze, refund) is transparently recorded and traceable by the user within the app.
+(8) Every button transaction (credit, debit, freeze, refund) is transparently recorded and traceable by the user within the app.
 
 ---
 

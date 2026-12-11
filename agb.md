@@ -129,7 +129,7 @@ Die Plattform setzt diese Voraussetzung technisch durch eine automatisierte Inha
 
 ### 5.6 Sendungsnummer
 
-(10) Mit Eingabe der Sendungsnummer und deren Übermittlung an den Tauschpartner gilt der Versand als verbindlich bestätigt. Eine Stornierung des Tauschs ist ab diesem Zeitpunkt nicht mehr möglich.
+(10) Mit Eingabe der Sendungsnummer und deren Übermittlung an den Tauschpartner gilt der Versand als verbindlich bestätigt. Eine Stornierung des Tauschs ist ab diesem Zeitpunkt nicht mehr möglich. Die Sendungsnummer muss die vom Versanddienstleister vergebene Nummer der tatsächlichen Sendung sein. Eine erfundene oder fremde Sendungsnummer ist ein Verstoß gegen diese Bedingungen und kann zur Sperrung des Kontos führen.
 
 ### 5.7 Abbruch und Stornierung
 
@@ -156,22 +156,24 @@ Die Plattform setzt diese Voraussetzung technisch durch eine automatisierte Inha
 (3) Knöpfe sind interne Plattform-Credits ohne wirtschaftlichen Wert. Sie können weder gekauft, verkauft noch auf andere Nutzer übertragen werden. Knöpfe werden ausschließlich durch folgende Ereignisse gutgeschrieben:
 
 1. **Einstiegsguthaben:** Jeder neue Nutzer erhält automatisch einen (1) Knopf, 12 Stunden nach Kontoerstellung.
-2. **Tier-Meilensteine:** Bei Erstfreischaltung der Tiers „Story Hunter", „Connoisseur" und „Macobu Legend" wird je ein (1) zusätzlicher Knopf gutgeschrieben. Jeder Meilenstein kann nur einmal einen Knopf gewähren.
+2. **Tier-Meilensteine:** Bei Erstfreischaltung der Tiers „Story Hunter", „Connoisseur" und „Macobu Legend" wird je ein (1) zusätzlicher Knopf gutgeschrieben. Jeder Meilenstein kann nur einmal einen Knopf gewähren. Für die Tiers zählen abgeschlossene Tausche mit verschiedenen Tauschpartnern; mehrere Tausche mit demselben Nutzer zählen einmal.
 3. **Als anbietender Nutzer im Knopftausch:** User B erhält nach erfolgreichem Abschluss eines Knopftauschs einen (1) Knopf.
 
 ### 5a.3 Verwendung und Einfrierung von Knöpfen
 
-(4) Ein Knopf wird bei Initiierung einer Knopftausch-Anfrage durch User A eingefroren (Status „credits_pending") und erst nach beidseitiger Empfangsbestätigung endgültig abgebucht.
+(4) Ein Knopf wird bei Initiierung einer Knopftausch-Anfrage durch User A eingefroren (Status „credits_pending") und erst nach der Empfangsbestätigung durch User A endgültig abgebucht.
 
 (5) Bei Ablehnung oder Abbruch eines Knopftauschs vor dem Abschluss wird der eingefrorene Knopf automatisch an User A zurückerstattet.
 
+(6) Meldet User A, dass ein versendetes Macobu nicht angekommen ist, bleibt der Knopf bis zur Klärung eingefroren. Der Anbieter klärt den Fall im Einzelfall und erstattet den Knopf an User A oder verbucht den Tausch als abgeschlossen. Eine automatische Erstattung erfolgt nicht.
+
 ### 5a.4 Kein Geldwert, kein Auszahlungsanspruch
 
-(6) Knöpfe haben keinen monetären Wert. Es besteht kein Anspruch auf Auszahlung, Umtausch, Übertragung oder Entschädigung für Knöpfe — weder während des laufenden Betriebs noch bei Account-Löschung, Kündigung des Nutzungsverhältnisses oder Einstellung der Plattform.
+(7) Knöpfe haben keinen monetären Wert. Es besteht kein Anspruch auf Auszahlung, Umtausch, Übertragung oder Entschädigung für Knöpfe — weder während des laufenden Betriebs noch bei Account-Löschung, Kündigung des Nutzungsverhältnisses oder Einstellung der Plattform.
 
 ### 5a.5 Buchungsprotokoll
 
-(7) Jede Knopf-Transaktion (Erhalt, Ausgabe, Einfrierung, Rückerstattung) wird transparent protokolliert und ist für den Nutzer in der App nachvollziehbar.
+(8) Jede Knopf-Transaktion (Erhalt, Ausgabe, Einfrierung, Rückerstattung) wird transparent protokolliert und ist für den Nutzer in der App nachvollziehbar.
 
 ---
 
