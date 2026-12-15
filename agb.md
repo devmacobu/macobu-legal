@@ -177,7 +177,7 @@ Die Plattform setzt diese Voraussetzung technisch durch eine automatisierte Inha
 
 ### 5a.5 Buchungsprotokoll
 
-(8) Jede Knopf-Transaktion (Erhalt, Ausgabe, Einfrierung, Rückerstattung) wird transparent protokolliert und ist für den Nutzer in der App nachvollziehbar.
+(8) Jede Knopf-Transaktion (Erhalt, Ausgabe, Einfrierung, Rückerstattung) wird transparent protokolliert. Der Nutzer kann das Protokoll jederzeit über den Datenexport in der App abrufen oder beim Support anfragen.
 
 ---
 

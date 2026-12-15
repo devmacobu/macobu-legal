@@ -177,7 +177,7 @@ The platform enforces this requirement technically via an automated content chec
 
 ### 5a.5 Transaction Log
 
-(8) Every button transaction (credit, debit, freeze, refund) is transparently recorded and traceable by the user within the app.
+(8) Every button transaction (credit, debit, freeze, refund) is transparently recorded. The user can retrieve the log at any time via the data export in the app or request it from support.
 
 ---
 
