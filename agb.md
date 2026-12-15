@@ -141,6 +141,10 @@ Die Plattform setzt diese Voraussetzung technisch durch eine automatisierte Inha
 
 (13) Der Tausch ist grundsätzlich weltweit möglich. Der Anbieter empfiehlt jedoch aufgrund der erhöhten Versandkosten und -risiken, Tausche auf den deutschsprachigen Raum (Deutschland, Österreich, Schweiz) zu beschränken. Der Anbieter übernimmt keine Haftung für zollrechtliche Konsequenzen bei internationalen Sendungen.
 
+### 5.9 Höchstzahl gleichzeitiger Tausche
+
+(14) Je Konto können höchstens **fünf Tausche gleichzeitig** laufen (Direkt-Tausch und Knopftausch zusammen). Eigene Anfragen zählen ab dem Absenden, erhaltene Anfragen erst ab der Annahme. Die Grenze dient dem Schutz vor Missbrauch.
+
 ---
 
 ## § 5a Knopftausch (Credit-System)

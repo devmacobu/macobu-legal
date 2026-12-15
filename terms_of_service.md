@@ -141,6 +141,10 @@ The platform enforces this requirement technically via an automated content chec
 
 (13) Trades are generally possible worldwide. However, due to increased shipping costs and risks, the Provider recommends restricting trades to the German-speaking region (Germany, Austria, Switzerland). The Provider assumes no liability for customs law consequences of international shipments.
 
+### 5.9 Maximum Number of Simultaneous Trades
+
+(14) No more than **five trades per account can run at the same time** (direct trades and Button Exchanges combined). The user's own requests count from the moment they are sent; requests received count only once they are accepted. This limit serves to prevent misuse.
+
 ---
 
 ## § 5a Button Exchange (Credit System)
