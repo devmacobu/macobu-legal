@@ -8,7 +8,7 @@ Germany
 
 E-Mail: support@macobu.de
 
-**Last updated:** December 2026
+**Last updated:** 16 December 2026
 
 ---
 
@@ -33,7 +33,7 @@ We process personal data on the basis of the following legal grounds:
 
 When you register, we collect:
 
-- **E-mail address:** For identification, login and password resets. Legal basis: Art. 6(1)(b) GDPR.
+- **E-mail address:** For identification, login and password resets. After registration we send a confirmation link to this address, and on request a code and link to reset your password (sent via IONOS, see 3.12). Legal basis: Art. 6(1)(b) GDPR.
 - **Password:** Stored exclusively as an encrypted hash (bcrypt), never in plaintext. Legal basis: Art. 6(1)(b) GDPR.
 - **Consent timestamp:** Date and time of your agreement to this Privacy Policy at registration — as proof of consent pursuant to Art. 7(1) GDPR.
 
@@ -128,8 +128,8 @@ When you tap "Local stores nearby" in the wish list, the app requests your GPS l
 - **Data processed:** GPS coordinates (latitude, longitude)
 - **Purpose:** Displaying local bookshops and speciality stores
 - **Legal basis:** Art. 6(1)(a) GDPR (consent via explicit in-app confirmation before the first location request)
-- **Storage:** Your location is **not stored** — it is used exclusively in memory to query the Google Places API, then immediately discarded.
-- **Disclosure:** Your coordinates are transmitted once to the Google Places API (via our server-side proxy) to search for nearby stores. The Google Places API does not receive a user ID or other personal data.
+- **Storage:** Your location is **not stored** and not logged. Our server uses it in memory for this one search only and then discards it.
+- **Disclosure:** For the search, our server sends your **approximate location** to the Google Places API: it first rounds the coordinates to two decimal places (about 1 km). Google receives neither your exact location nor a user ID or any other personal data. Our server calculates the distances to the stores using your exact location (see 3.7).
 - **Refusal:** You may deny the permission or revoke it at any time in your device settings. All other app functions remain unaffected.
 
 ### 2.10 Push Notifications
@@ -162,7 +162,7 @@ We use **Supabase, Inc.** as a technical service provider for database, authenti
 
 ### 3.2 Google Books API
 
-We use the Google Books API to search for book metadata. Requests are made exclusively via a server-side proxy; no personal user data is transmitted, only search queries (title, ISBN).
+We use the Google Books API to search for book metadata. Search requests are made by our server (proxy); no personal user data is transmitted, only search terms (title, ISBN). Cover images from Google Books, however, are loaded by the app directly from Google (see 3.10).
 
 - **Provider:** Google LLC, USA
 - **Legal basis for third-country transfer:** Standard Contractual Clauses (SCCs)
@@ -170,21 +170,21 @@ We use the Google Books API to search for book metadata. Requests are made exclu
 
 ### 3.3 Open Library (Internet Archive)
 
-We use Open Library for book metadata. Search queries are transmitted without user identification.
+We use Open Library for book metadata. The app requests book descriptions directly from Open Library by ISBN and also loads cover images directly. In doing so, Open Library receives your device's IP address, but no user ID, name or e-mail address (see 3.10).
 
 - **Provider:** Internet Archive, USA
 - **Privacy policy:** https://archive.org/about/terms.php
 
 ### 3.4 MangaDex
 
-We use the MangaDex API for manga metadata. Search queries are transmitted without user identification.
+We use the MangaDex API for manga metadata. The app requests manga descriptions and part of the manga title searches directly from MangaDex and also loads cover images directly. In doing so, MangaDex receives your device's IP address, but no user ID, name or e-mail address (see 3.10).
 
 - **Provider:** MangaDex
 - **Privacy policy:** https://mangadex.org/privacy
 
 ### 3.5 ComicVine (Fandom)
 
-We use the ComicVine API for comic metadata. Requests are made via a server-side proxy; no personal user data is transmitted.
+We use the ComicVine API for comic metadata. Requests are made via a server-side proxy; no personal user data is transmitted. Cover images are loaded by the app directly from ComicVine (see 3.10).
 
 - **Provider:** Fandom, Inc., USA
 - **Legal basis for third-country transfer:** Standard Contractual Clauses (SCCs)
@@ -192,21 +192,31 @@ We use the ComicVine API for comic metadata. Requests are made via a server-side
 
 ### 3.6 HERE Geocoding (Address Autocomplete)
 
-For address input in the trade exchange we use the HERE Geocoding API. The address text you type (e.g. street name) is transmitted via a server-side proxy to HERE in order to generate address suggestions. No user account is created with HERE.
+For address input in direct trades we use the HERE Geocoding API. The address text you type (e.g. street name) is transmitted via a server-side proxy to HERE in order to generate address suggestions. No user account is created with HERE. In the Button Exchange, address suggestions come from Google (see 3.7).
 
 - **Provider:** HERE Global B.V., Netherlands (EU)
 - **Data processed:** Typed address text (without user attribution by HERE)
 - **Legal basis:** Art. 6(1)(b) GDPR (performance of contract — required for trade address entry)
 - **Privacy policy:** https://www.here.com/privacy
 
-### 3.7 Google Places API (Local Bookstore Search)
+### 3.7 Google Places API (Stores Nearby, Address Input in the Button Exchange)
 
-For the "Local stores nearby" feature in the wish list we use the Google Places API (Nearby Search). Your GPS coordinates are transmitted once via our server-side proxy to the Google Places API to find nearby bookshops, manga stores, and comic shops.
+We use the Google Places API for two features. In both cases our server makes the request (proxy); Google receives no user ID, name or e-mail address.
+
+**Stores nearby:** For the "Local stores nearby" feature in the wish list (Nearby Search), our server sends your approximate location to Google to find nearby bookshops, manga stores, and comic shops. To do so, it rounds your GPS coordinates to two decimal places (about 1 km). Our server calculates the distances using your exact location and then discards it.
+
+- **Data processed:** Rounded GPS coordinates
+- **Legal basis:** Art. 6(1)(a) GDPR (consent via explicit in-app confirmation before the first location request)
+
+**Address input in the Button Exchange:** When you type your shipping address in a Button Exchange, our server sends the text you typed to Google to generate address suggestions and retrieves the address components for the suggestions (street, house number, postcode, city, country).
+
+- **Data processed:** Typed address text
+- **Legal basis:** Art. 6(1)(b) GDPR (performance of contract — required for trade address entry)
+
+For both features:
 
 - **Provider:** Google LLC, USA
-- **Data processed:** GPS coordinates (transient, not stored by us); the Google Places API processes the coordinates solely to execute the search query. No personal data such as user ID, name or e-mail address is transmitted.
 - **Third-country transfer:** USA — Legal basis: Standard Contractual Clauses (SCCs) pursuant to Art. 46(2)(c) GDPR
-- **Legal basis:** Art. 6(1)(a) GDPR (consent via explicit in-app confirmation before the first location request)
 - **Privacy policy:** https://policies.google.com/privacy
 
 ### 3.8 Firebase Cloud Messaging
@@ -224,6 +234,38 @@ We use ISBNdb to look up book metadata by ISBN number. Requests are made exclusi
 - **Provider:** ISBNdb, USA
 - **Data processed:** ISBN numbers and search titles (without user attribution)
 - **Privacy policy:** https://isbndb.com/privacy-policy
+
+### 3.10 Direct Requests from the App (Covers, Descriptions, Manga Search)
+
+Some content is loaded by the app directly from the sources' servers, without going through our server:
+
+- **Cover images** from Google Books (Google LLC, USA), Open Library (Internet Archive, USA), MangaDex, ISBNdb (USA), ComicVine (Fandom, Inc., USA) and AniList (see 3.11)
+- **Book descriptions** from Open Library (by ISBN) and from MangaDex
+- **Manga title search:** part of the search requests to MangaDex
+
+For technical reasons, the respective provider receives your device's IP address, the time, the requested file or search query and common connection data (e.g. the identifier of the app or operating system). The app does not transmit a user ID, your name or your e-mail address. We do not store cover images on our own servers.
+
+- **Purpose:** Fast and complete display of books, manga and comics in Discover, Library, Wish List, Archive and Trade Exchange
+- **Legal basis:** Art. 6(1)(f) GDPR (legitimate interest in a fast and complete display)
+- **Third-country transfer:** Several providers are based in the USA. Where a provider is certified under the EU-U.S. Data Privacy Framework, the European Commission's adequacy decision applies; otherwise a level of data protection comparable to EU law is not guaranteed there.
+- **Objection:** You may object to this processing under Art. 21 GDPR (see 5.6).
+
+### 3.11 AniList
+
+If MangaDex has no cover for a manga, our server searches AniList for a cover. Our server only transmits the manga title, no user data. The app loads the cover image directly from AniList (see 3.10).
+
+- **Provider:** AniList (anilist.co)
+- **Data processed:** Manga title (without user attribution); when the image is loaded, the connection data described in 3.10
+- **Privacy policy:** https://anilist.co/terms
+
+### 3.12 IONOS (E-Mail)
+
+We use IONOS e-mail services for e-mails about your account and for our support mailbox. Confirmation and password e-mails are sent by our backend (Supabase, see 3.1) via the mailbox noreply@macobu.de at IONOS. E-mails to support@macobu.de are also received via IONOS.
+
+- **Provider:** IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Germany
+- **Data processed:** E-mail address, content of the e-mail (e.g. confirmation link or code), time of sending; for messages to our support, also everything you write to us
+- **Legal basis:** Art. 6(1)(b) GDPR (providing your account and handling your requests); data processing agreement pursuant to Art. 28 GDPR
+- **Privacy policy:** https://www.ionos.de/datenschutzerklaerung
 
 ---
 

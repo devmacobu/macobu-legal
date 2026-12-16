@@ -8,7 +8,7 @@ Deutschland
 
 E-Mail: support@macobu.de
 
-**Letzte Aktualisierung:** Dezember 2026
+**Letzte Aktualisierung:** 16. Dezember 2026
 
 ---
 
@@ -33,7 +33,7 @@ Wir verarbeiten personenbezogene Daten auf Basis folgender Rechtsgrundlagen:
 
 Bei der Registrierung erheben wir:
 
-- **E-Mail-Adresse:** Zur Identifikation, Anmeldung und für Passwort-Resets. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
+- **E-Mail-Adresse:** Zur Identifikation, Anmeldung und für Passwort-Resets. An diese Adresse schicken wir nach der Registrierung einen Link zur Bestätigung und auf Anfrage einen Code und Link zum Zurücksetzen des Passworts (Versand über IONOS, siehe 3.12). Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
 - **Passwort:** Wird ausschließlich als verschlüsselter Hash (bcrypt) gespeichert, nie im Klartext. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
 - **Einwilligungs-Zeitstempel:** Datum und Uhrzeit der Zustimmung zu dieser Datenschutzerklärung bei der Registrierung — als Nachweis der Einwilligung gemäß Art. 7 Abs. 1 DSGVO.
 
@@ -129,8 +129,8 @@ Wenn du in der Wunschliste auf „Lokal in deiner Nähe" tippst, fragt die App e
 - **Verarbeitete Daten:** GPS-Koordinaten (Breitengrad, Längengrad)
 - **Zweck:** Anzeige lokaler Buchhandlungen und Fachgeschäfte
 - **Rechtsgrundlage:** Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch explizite Bestätigung in der App vor der ersten Standortabfrage)
-- **Speicherung:** Der Standort wird **nicht gespeichert** — er wird ausschließlich transient im Arbeitsspeicher verwendet, um die Google Places API anzufragen, und danach sofort verworfen.
-- **Weitergabe:** Deine Koordinaten werden einmalig an die Google Places API (über unseren serverseitigen Proxy) übermittelt, um Läden in deiner Nähe zu suchen. Die Google Places API erhält keine Nutzer-ID oder andere personenbezogene Daten.
+- **Speicherung:** Der Standort wird **nicht gespeichert** und nicht protokolliert. Unser Server verwendet ihn nur für diese eine Suche im Arbeitsspeicher und verwirft ihn danach.
+- **Weitergabe:** Für die Suche übermittelt unser Server deinen **ungefähren Standort** an die Google Places API: Er rundet die Koordinaten vorher auf zwei Nachkommastellen (etwa 1 km). Google erhält weder deinen genauen Standort noch eine Nutzer-ID oder andere personenbezogene Daten. Die Entfernungen zu den Läden berechnet unser Server mit dem genauen Standort (siehe 3.7).
 - **Ablehnung:** Du kannst die Berechtigung verweigern oder jederzeit in den Systemeinstellungen widerrufen. Die übrigen App-Funktionen sind davon nicht betroffen.
 
 ### 2.10 Push-Benachrichtigungen
@@ -163,7 +163,7 @@ Wir nutzen **Supabase, Inc.** als technischen Dienstleister für Datenbank, Auth
 
 ### 3.2 Google Books API
 
-Für die Suche nach Buchmetadaten nutzen wir die Google Books API. Anfragen werden ausschließlich über einen serverseitigen Proxy gestellt; es werden keine personenbezogenen Nutzerdaten übermittelt, sondern nur Suchanfragen (Titel, ISBN).
+Für die Suche nach Buchmetadaten nutzen wir die Google Books API. Suchanfragen stellt unser Server (Proxy); dabei werden keine personenbezogenen Nutzerdaten übermittelt, sondern nur Suchbegriffe (Titel, ISBN). Cover-Bilder von Google Books lädt die App dagegen direkt von Google (siehe 3.10).
 
 - **Anbieter:** Google LLC, USA
 - **Rechtsgrundlage für Drittlandübermittlung:** Standardvertragsklauseln (SCCs)
@@ -171,21 +171,21 @@ Für die Suche nach Buchmetadaten nutzen wir die Google Books API. Anfragen werd
 
 ### 3.3 Open Library (Internet Archive)
 
-Für Buchmetadaten nutzen wir Open Library. Suchanfragen werden ohne Nutzer-Identifikation übermittelt.
+Für Buchmetadaten nutzen wir Open Library. Klappentexte fragt die App anhand der ISBN direkt bei Open Library ab, Cover-Bilder lädt sie ebenfalls direkt. Dabei erhält Open Library die IP-Adresse deines Geräts, aber keine Nutzer-ID, keinen Namen und keine E-Mail-Adresse (siehe 3.10).
 
 - **Anbieter:** Internet Archive, USA
 - **Datenschutzerklärung:** https://archive.org/about/terms.php
 
 ### 3.4 MangaDex
 
-Für Manga-Metadaten nutzen wir die MangaDex-API. Suchanfragen werden ohne Nutzer-Identifikation übermittelt.
+Für Manga-Metadaten nutzen wir die MangaDex-API. Klappentexte zu Manga und einen Teil der Manga-Titelsuche fragt die App direkt bei MangaDex ab, Cover-Bilder lädt sie ebenfalls direkt. Dabei erhält MangaDex die IP-Adresse deines Geräts, aber keine Nutzer-ID, keinen Namen und keine E-Mail-Adresse (siehe 3.10).
 
 - **Anbieter:** MangaDex
 - **Datenschutzerklärung:** https://mangadex.org/privacy
 
 ### 3.5 ComicVine (Fandom)
 
-Für Comic-Metadaten nutzen wir die ComicVine-API. Anfragen werden über einen serverseitigen Proxy gestellt; es werden keine personenbezogenen Nutzerdaten übermittelt.
+Für Comic-Metadaten nutzen wir die ComicVine-API. Anfragen werden über einen serverseitigen Proxy gestellt; es werden keine personenbezogenen Nutzerdaten übermittelt. Cover-Bilder lädt die App direkt von ComicVine (siehe 3.10).
 
 - **Anbieter:** Fandom, Inc., USA
 - **Rechtsgrundlage für Drittlandübermittlung:** Standardvertragsklauseln (SCCs)
@@ -193,20 +193,31 @@ Für Comic-Metadaten nutzen wir die ComicVine-API. Anfragen werden über einen s
 
 ### 3.6 HERE Geocoding (Adressvervollständigung)
 
-Für die Adresseingabe in der Tauschbörse nutzen wir die HERE Geocoding API. Die von dir eingetippten Adresstexte (z.B. Straßenname) werden über einen serverseitigen Proxy an HERE übermittelt, um Adressvorschläge zu erzeugen. Es wird kein Nutzerkonto bei HERE erstellt.
+Für die Adresseingabe beim Direkt-Tausch nutzen wir die HERE Geocoding API. Die von dir eingetippten Adresstexte (z. B. Straßenname) werden über einen serverseitigen Proxy an HERE übermittelt, um Adressvorschläge zu erzeugen. Es wird kein Nutzerkonto bei HERE erstellt. Beim Knopftausch kommen die Adressvorschläge von Google (siehe 3.7).
 
 - **Anbieter:** HERE Global B.V., Niederlande (EU)
 - **Verarbeitete Daten:** Eingetippte Adresstexte (ohne Nutzerbezug durch HERE)
+- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung — nötig für die Adresseingabe im Tausch)
 - **Datenschutzerklärung:** https://www.here.com/privacy
 
-### 3.7 Google Places API (lokale Buchhandlungssuche)
+### 3.7 Google Places API (Läden in der Nähe, Adresseingabe im Knopftausch)
 
-Für die Funktion „Lokal in deiner Nähe" in der Wunschliste nutzen wir die Google Places API (Nearby Search). Dabei werden deine GPS-Koordinaten einmalig über unseren serverseitigen Proxy an die Google Places API übermittelt, um nahegelegene Buchhandlungen, Manga- und Comicläden zu finden.
+Wir nutzen die Google Places API für zwei Funktionen. In beiden Fällen stellt unser Server die Anfrage (Proxy); Google erhält keine Nutzer-ID, keinen Namen und keine E-Mail-Adresse.
+
+**Läden in der Nähe:** Für die Funktion „Lokal in deiner Nähe" in der Wunschliste (Nearby Search) übermittelt unser Server deinen ungefähren Standort an Google, um nahegelegene Buchhandlungen, Manga- und Comicläden zu finden. Dafür rundet er deine GPS-Koordinaten auf zwei Nachkommastellen (etwa 1 km). Die Entfernungen berechnet unser Server mit dem genauen Standort und verwirft ihn danach.
+
+- **Verarbeitete Daten:** Gerundete GPS-Koordinaten
+- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch explizite Bestätigung vor der ersten Standortabfrage)
+
+**Adresseingabe im Knopftausch:** Wenn du beim Knopftausch deine Versandadresse eintippst, schickt unser Server den eingetippten Text an Google, um Adressvorschläge zu erzeugen, und ruft zu den Vorschlägen die Adressbestandteile ab (Straße, Hausnummer, Postleitzahl, Ort, Land).
+
+- **Verarbeitete Daten:** Eingetippte Adresstexte
+- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung — nötig für die Adresseingabe im Tausch)
+
+Für beide Funktionen gilt:
 
 - **Anbieter:** Google LLC, USA
-- **Verarbeitete Daten:** GPS-Koordinaten (transient, nicht gespeichert von uns); die Google Places API verarbeitet die Koordinaten ausschließlich zur Durchführung der Suchanfrage. Es werden keine personenbezogenen Daten wie Nutzer-ID, Name oder E-Mail-Adresse übermittelt.
 - **Drittlandübermittlung:** USA — Rechtsgrundlage: Standardvertragsklauseln (SCCs) gemäß Art. 46 Abs. 2 lit. c DSGVO
-- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch explizite Bestätigung vor der ersten Standortabfrage)
 - **Datenschutzerklärung Google:** https://policies.google.com/privacy
 
 ### 3.8 Firebase Cloud Messaging
@@ -224,6 +235,38 @@ Für die Suche nach Buchmetadaten anhand von ISBN-Nummern nutzen wir ISBNdb. Anf
 - **Anbieter:** ISBNdb, USA
 - **Verarbeitete Daten:** ISBN-Nummern und Suchtitel (ohne Nutzerbezug)
 - **Datenschutzerklärung:** https://isbndb.com/privacy-policy
+
+### 3.10 Direkte Abrufe aus der App (Cover, Klappentexte, Manga-Suche)
+
+Einige Inhalte lädt die App direkt von den Servern der Quellen, ohne Umweg über unseren Server:
+
+- **Cover-Bilder** von Google Books (Google LLC, USA), Open Library (Internet Archive, USA), MangaDex, ISBNdb (USA), ComicVine (Fandom, Inc., USA) und AniList (siehe 3.11)
+- **Klappentexte** von Open Library (anhand der ISBN) und von MangaDex
+- **Manga-Titelsuche:** einen Teil der Suchanfragen bei MangaDex
+
+Dabei erhält der jeweilige Anbieter technisch bedingt die IP-Adresse deines Geräts, den Zeitpunkt, die angefragte Datei bzw. Suchanfrage und übliche Verbindungsdaten (z. B. die Kennung der App oder des Betriebssystems). Eine Nutzer-ID, deinen Namen oder deine E-Mail-Adresse übermittelt die App dabei nicht. Cover-Bilder speichern wir nicht auf eigenen Servern.
+
+- **Zweck:** Schnelle und vollständige Anzeige von Büchern, Manga und Comics in Entdecken, Bibliothek, Wunschliste, Archiv und Tauschbörse
+- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer schnellen und vollständigen Darstellung)
+- **Drittlandübermittlung:** Mehrere Anbieter sitzen in den USA. Soweit ein Anbieter nach dem EU-US-Datenschutzrahmen (EU-U.S. Data Privacy Framework) zertifiziert ist, gilt der Angemessenheitsbeschluss der EU-Kommission; andernfalls ist dort ein dem EU-Recht vergleichbares Datenschutzniveau nicht gewährleistet.
+- **Widerspruch:** Du kannst dieser Verarbeitung nach Art. 21 DSGVO widersprechen (siehe 5.6).
+
+### 3.11 AniList
+
+Findet MangaDex für einen Manga kein Cover, sucht unser Server bei AniList nach einem Cover. Dabei übermittelt unser Server nur den Titel des Manga, keine Nutzerdaten. Das Cover-Bild lädt die App direkt von AniList (siehe 3.10).
+
+- **Anbieter:** AniList (anilist.co)
+- **Verarbeitete Daten:** Manga-Titel (ohne Nutzerbezug); beim Laden des Bildes die Verbindungsdaten aus 3.10
+- **Datenschutzerklärung:** https://anilist.co/terms
+
+### 3.12 IONOS (E-Mail)
+
+Für E-Mails zu deinem Konto und für unser Support-Postfach nutzen wir die E-Mail-Dienste von IONOS. Bestätigungs- und Passwort-E-Mails verschickt unser Backend (Supabase, siehe 3.1) über das Postfach noreply@macobu.de bei IONOS. E-Mails an support@macobu.de empfangen wir ebenfalls über IONOS.
+
+- **Anbieter:** IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Deutschland
+- **Verarbeitete Daten:** E-Mail-Adresse, Inhalt der E-Mail (z. B. Bestätigungslink oder Code), Zeitpunkt des Versands; bei Nachrichten an den Support zusätzlich alles, was du uns schreibst
+- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung deines Kontos und Bearbeitung deiner Anfragen); Vereinbarung zur Auftragsverarbeitung gemäß Art. 28 DSGVO
+- **Datenschutzerklärung:** https://www.ionos.de/datenschutzerklaerung
 
 ---
 
