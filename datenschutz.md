@@ -8,7 +8,7 @@ Deutschland
 
 E-Mail: support@macobu.de
 
-**Letzte Aktualisierung:** 16. Dezember 2026
+**Letzte Aktualisierung:** 18. Dezember 2026
 
 ---
 
@@ -135,7 +135,7 @@ Wenn du in der Wunschliste auf „Lokal in deiner Nähe" tippst, fragt die App e
 
 ### 2.10 Push-Benachrichtigungen
 
-Macobu nutzt Firebase Cloud Messaging (FCM) für Push-Benachrichtigungen. Mit deiner ausdrücklichen Einwilligung wird ein Gerätetoken (FCM-Token) gespeichert, um dir Benachrichtigungen über Tauschaktivitäten zuzustellen (z.B. neue Tauschanfrage, Tausch bestätigt, Paket versendet). Du kannst deine Einwilligung jederzeit widerrufen, indem du Push-Benachrichtigungen in den Geräteeinstellungen deaktivierst oder dich aus der App abmeldest. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO.
+Macobu nutzt Firebase Cloud Messaging (FCM) für Push-Benachrichtigungen. Mit deiner ausdrücklichen Einwilligung wird ein Gerätetoken (FCM-Token) gespeichert, um dir Benachrichtigungen über Tauschaktivitäten (z. B. neue Tauschanfrage, Tausch bestätigt, Paket versendet), neue Chat-Nachrichten und Nachrichten des Macobu-Teams zuzustellen. Benachrichtigungen zu Chat-Nachrichten enthalten den Benutzernamen des Absenders und den Anfang der Nachricht (bis etwa 120 Zeichen). Titel und Text einer Benachrichtigung werden über Firebase Cloud Messaging (Google) an dein Gerät übermittelt (siehe 3.8). Du kannst deine Einwilligung jederzeit widerrufen, indem du Push-Benachrichtigungen in den Geräteeinstellungen deaktivierst oder dich aus der App abmeldest. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO.
 
 ### 2.11 Moderations- und Sanktionsdaten
 
@@ -225,6 +225,7 @@ Für beide Funktionen gilt:
 Wir nutzen Firebase Cloud Messaging (FCM) für Push-Benachrichtigungen.
 
 - **Anbieter:** Google LLC, USA
+- **Verarbeitete Daten:** Gerätetoken sowie Titel und Text der Benachrichtigung; bei Chat-Nachrichten der Benutzername des Absenders und der Anfang der Nachricht
 - **Rechtsgrundlage:** Einwilligung (Art. 6 Abs. 1 lit. a DSGVO); Standardvertragsklauseln (SCCs) für Drittlandübermittlung gemäß Art. 46 Abs. 2 lit. c DSGVO
 - **Datenschutzerklärung:** https://firebase.google.com/support/privacy
 
