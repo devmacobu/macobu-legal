@@ -8,7 +8,7 @@ Germany
 
 E-Mail: support@macobu.de
 
-**Last updated:** 18 December 2026
+**Last updated:** 23 December 2026
 
 ---
 
@@ -72,7 +72,7 @@ Macobu enables the direct exchange of books, manga and comics between users (pee
 
 - **Delivery address:** To complete a trade you provide a delivery address (full name, street and house number, postcode, city, country). This address is made accessible exclusively to the respective trade partner for shipping purposes. **It is automatically and permanently deleted after the trade is completed — after that it is no longer accessible to us or to the trade partner.** A subsequent change to the entered address is technically not possible. Legal basis: Art. 6(1)(b) GDPR (required for performance of the trade service).
 
-- **Tracking number:** The tracking number you enter is displayed to the trade partner and automatically deleted 90 days after the trade is completed. Legal basis: Art. 6(1)(b) GDPR.
+- **Tracking number:** The tracking number you enter is displayed to the trade partner and automatically deleted 90 days after the trade is completed. Legal basis: Art. 6(1)(b) GDPR. For abuse detection (section 2.11) we additionally check whether it is used more than once or in an implausible form; legal basis for this: Art. 6(1)(f) GDPR.
 
 - **Support access during active trades:** Prior to completion of an active trade, our support team may access delivery addresses and tracking numbers in the context of contract performance in order to assist with problems (e.g. incorrect address, failed shipment). After the trade is completed this is technically no longer possible, as the address data is automatically deleted. Legal basis: Art. 6(1)(b) GDPR.
 
@@ -141,11 +141,12 @@ Macobu uses Firebase Cloud Messaging (FCM) for push notifications. With your exp
 To ensure platform safety and to fulfil our obligations under the Digital Services Act (DSA), the following moderation data is processed:
 
 - **Reports:** When a user reports a message or content, a report record is created (report type, reported content, reporting user ID, reason category, timestamp, processing status). Reported content is retained for at least 30 days — even if the reporting user deletes their account.
-- **Sanctions:** Warnings, temporary chat or account suspensions, and permanent bans are recorded (user ID, sanction type, reason, duration, timestamp). This data is retained until the affected user's account is deleted.
+- **Sanctions:** Warnings, temporary chat or account suspensions, suspensions of the trade function, and permanent bans are recorded (user ID, sanction type, reason, duration, timestamp). This data is retained until the affected user's account is deleted.
+- **Abuse detection in the trade exchange:** To detect sham trades and misuse of buttons (Knöpfe), we automatically analyse existing trade data: how often the same accounts trade with each other, whether an account receives buttons from several newly created accounts, whether tracking numbers are used more than once or in an implausible form, and whether shipments remain without confirmed receipt for a long time. Only the Provider's staff can see the results; every access is logged. A conspicuous result never has automatic consequences: a staff member reviews the individual case and may suspend an account's trade function temporarily or permanently (§ 9 of the Terms of Service). No additional data is stored for this; the analysis uses the existing trade data within its retention periods.
 - **Forced username change:** The Provider may require a user to choose a new username at their next login as a moderation measure. This action is logged via a flag on the user's profile.
 - **Content blocklist:** Certain content (e.g. media listed on the youth protection index) is maintained in an internal blocklist based on ISBN. This list contains no personal data of any users.
 
-Legal basis: Art. 6(1)(c) GDPR (legal obligation under the DSA) and Art. 6(1)(f) GDPR (legitimate interest in platform security).
+Legal basis: Art. 6(1)(c) GDPR (legal obligation under the DSA) and Art. 6(1)(f) GDPR (legitimate interest in platform security and in a fair trade exchange free of fraud and misuse of buttons).
 
 ---
 

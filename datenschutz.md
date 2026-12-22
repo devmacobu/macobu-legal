@@ -8,7 +8,7 @@ Deutschland
 
 E-Mail: support@macobu.de
 
-**Letzte Aktualisierung:** 18. Dezember 2026
+**Letzte Aktualisierung:** 23. Dezember 2026
 
 ---
 
@@ -72,7 +72,7 @@ Macobu ermöglicht den direkten Tausch von Büchern, Mangas und Comics zwischen 
 
 - **Lieferadresse:** Zur Durchführung eines Tauschs gibst du eine Lieferadresse an (Vollständiger Name, Straße und Hausnummer, Postleitzahl, Stadt, Land). Diese Adresse wird ausschließlich dem jeweiligen Tauschpartner für die Versandabwicklung zugänglich gemacht. **Sie wird nach Abschluss des Tauschs automatisch und dauerhaft gelöscht — danach ist sie weder für uns noch für den Tauschpartner einsehbar.** Eine nachträgliche Änderung der eingetragenen Adresse ist technisch nicht möglich. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (notwendig zur Vertragserfüllung des Tauschdiensts).
 
-- **Sendungsnummer:** Die von dir eingetragene Sendungsnummer wird dem Tauschpartner angezeigt und 90 Tage nach Tausch-Abschluss automatisch gelöscht. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
+- **Sendungsnummer:** Die von dir eingetragene Sendungsnummer wird dem Tauschpartner angezeigt und 90 Tage nach Tausch-Abschluss automatisch gelöscht. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO. Für die Missbrauchserkennung (Abschnitt 2.11) prüfen wir zusätzlich, ob sie mehrfach oder in unplausibler Form verwendet wird; Rechtsgrundlage dafür: Art. 6 Abs. 1 lit. f DSGVO.
 
 - **Support-Zugriff während laufender Tausche:** Vor Abschluss eines laufenden Tauschs kann unser Support im Rahmen der Vertragserfüllung auf Lieferadressen und Sendungsnummern zugreifen, um bei Problemen zu helfen (z.B. falsche Adresse, fehlgeschlagener Versand). Nach Abschluss des Tauschs ist dies technisch nicht mehr möglich, da die Adressdaten automatisch gelöscht werden. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
 
@@ -142,11 +142,12 @@ Macobu nutzt Firebase Cloud Messaging (FCM) für Push-Benachrichtigungen. Mit de
 Zur Sicherheit der Plattform und zur Erfüllung unserer Pflichten nach dem Digital Services Act (DSA) werden folgende Moderationsdaten verarbeitet:
 
 - **Meldungen:** Wenn ein Nutzer eine Nachricht oder einen Inhalt meldet, wird ein Meldungsdatensatz erstellt (Meldungstyp, gemeldeter Inhalt, meldende Nutzer-ID, Begründungskategorie, Zeitstempel, Bearbeitungsstatus). Gemeldete Inhalte werden für mindestens 30 Tage aufbewahrt — auch bei Account-Löschung des meldenden Nutzers.
-- **Sanktionen:** Verwarnungen, temporäre Chat- oder Account-Sperren und dauerhafte Sperren werden protokolliert (Nutzer-ID, Sanktionstyp, Begründung, Dauer, Zeitstempel). Diese Daten werden bis zur Löschung des betroffenen Accounts aufbewahrt.
+- **Sanktionen:** Verwarnungen, temporäre Chat- oder Account-Sperren, Sperren der Tauschfunktion und dauerhafte Sperren werden protokolliert (Nutzer-ID, Sanktionstyp, Begründung, Dauer, Zeitstempel). Diese Daten werden bis zur Löschung des betroffenen Accounts aufbewahrt.
+- **Missbrauchserkennung in der Tauschbörse:** Um Schein-Tausche und den Missbrauch von Knöpfen zu erkennen, werten wir vorhandene Tauschdaten automatisch aus: wie oft dieselben Accounts miteinander tauschen, ob ein Account Knöpfe von mehreren neu angelegten Accounts erhält, ob Sendungsnummern mehrfach oder in unplausibler Form verwendet werden und ob Sendungen lange ohne Empfangsbestätigung bleiben. Die Ergebnisse sehen nur Mitarbeiter des Anbieters; jeder Abruf wird protokolliert. Eine Auffälligkeit hat nie automatisch Folgen: Ein Mitarbeiter prüft den Einzelfall und kann die Tauschfunktion eines Accounts vorübergehend oder dauerhaft sperren (§ 9 AGB). Dafür werden keine zusätzlichen Daten gespeichert; die Auswertung nutzt die vorhandenen Tauschdaten innerhalb ihrer Speicherfristen.
 - **Benutzernamenänderung als Moderationsmaßnahme:** Der Anbieter kann festlegen, dass ein Nutzer beim nächsten Login einen neuen Benutzernamen wählen muss. Dieser Umstand wird in einem Flag protokolliert.
 - **Content Blocklist:** Bestimmte Inhalte (z.B. indizierte Medien) werden anhand ihrer ISBN in einer internen Sperrliste geführt. Diese Liste enthält keine personenbezogenen Daten der Nutzer.
 
-Rechtsgrundlage: Art. 6 Abs. 1 lit. c DSGVO (rechtliche Verpflichtung nach DSA) und Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an Plattformsicherheit).
+Rechtsgrundlage: Art. 6 Abs. 1 lit. c DSGVO (rechtliche Verpflichtung nach DSA) und Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an Plattformsicherheit und an einer fairen Tauschbörse ohne Betrug und Missbrauch der Knöpfe).
 
 ---
 
