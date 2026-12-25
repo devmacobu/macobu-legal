@@ -135,6 +135,8 @@ Die Plattform setzt diese Voraussetzung technisch durch eine automatisierte Inha
 
 (11) Ein Tausch kann vom Nutzer bis zur Eingabe der Sendungsnummer abgebrochen werden. Nach Eingabe der Sendungsnummer ist ein Abbruch ausgeschlossen.
 
+(11a) Wird eine Tauschanfrage 14 Tage lang nicht beantwortet, endet sie automatisch. Wird ein angenommener Tausch 30 Tage lang nicht fortgeführt und hat noch kein Beteiligter eine Sendungsnummer eingegeben, wird er automatisch abgebrochen; gespeicherte Lieferadressen werden gelöscht, eingesetzte Knöpfe zurückgebucht. Ab der Eingabe einer Sendungsnummer endet ein Tausch nicht automatisch.
+
 (12) Ein Rücktrittsrecht im Sinne des Fernabsatzrechts (§§ 312b ff. BGB) besteht nicht, da es sich um einen Tausch zwischen Privatpersonen handelt und der Anbieter nicht Vertragspartei ist.
 
 ### 5.8 Geografische Einschränkungen

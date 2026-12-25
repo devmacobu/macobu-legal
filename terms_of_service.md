@@ -135,6 +135,8 @@ The platform enforces this requirement technically via an automated content chec
 
 (11) A trade may be cancelled by the user up until the point of entering the tracking number. After the tracking number has been submitted, cancellation is excluded.
 
+(11a) If a trade request is not answered within 14 days, it ends automatically. If an accepted trade is not continued for 30 days and no participant has entered a tracking number yet, it is cancelled automatically; stored delivery addresses are deleted and buttons used are refunded. Once a tracking number has been entered, a trade does not end automatically.
+
 (12) A right of withdrawal under distance selling regulations does not apply, as the exchange takes place between private individuals and the Provider is not a party to the agreement.
 
 ### 5.8 Geographic Scope
