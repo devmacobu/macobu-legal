@@ -8,7 +8,7 @@ Germany
 
 E-Mail: support@macobu.de
 
-**Last updated:** 23 December 2026
+**Last updated:** 25 December 2026
 
 ---
 
@@ -119,7 +119,7 @@ Legal basis for the chat feature overall: Art. 6(1)(b) GDPR (performance of cont
 
 ### 2.8 Achievements and Badges
 
-- **Rating counter and badges:** The number of book ratings you have submitted is stored and used to unlock achievement badges. This count and a badge you have chosen to pin are visible on your public profile. No external profiling takes place — all calculations are based exclusively on your activity within the app. Legal basis: Art. 6(1)(b) GDPR.
+- **Rating counter and badges:** The number of book ratings you have submitted is stored and used to unlock achievement badges. So that each book counts only once, we keep a record of which books you have already rated (only the book, not your rating) until your account is deleted. This count and a badge you have chosen to pin are visible on your public profile. No external profiling takes place — all calculations are based exclusively on your activity within the app. Legal basis: Art. 6(1)(b) GDPR.
 
 ### 2.9 Location Data (Local Bookstore Search)
 

@@ -8,7 +8,7 @@ Deutschland
 
 E-Mail: support@macobu.de
 
-**Letzte Aktualisierung:** 23. Dezember 2026
+**Letzte Aktualisierung:** 25. Dezember 2026
 
 ---
 
@@ -120,7 +120,7 @@ Rechtsgrundlage für die Chatfunktion insgesamt: Art. 6 Abs. 1 lit. b DSGVO (Ver
 
 ### 2.8 Achievements und Badges
 
-- **Bewertungszähler und Abzeichen:** Die Anzahl deiner abgegebenen Buchbewertungen wird gespeichert und dient zur Freischaltung von Achievements-Abzeichen. Diese Zahl und ein von dir gewähltes, angepinntes Abzeichen sind auf deinem öffentlichen Profil sichtbar. Es findet kein externes Profiling statt — alle Berechnungen basieren ausschließlich auf deiner Aktivität innerhalb der App. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
+- **Bewertungszähler und Abzeichen:** Die Anzahl deiner abgegebenen Buchbewertungen wird gespeichert und dient zur Freischaltung von Achievements-Abzeichen. Damit jedes Buch nur einmal zählt, merken wir uns, welche Bücher du schon bewertet hast (nur das Buch, nicht deine Bewertung), bis zur Löschung deines Accounts. Diese Zahl und ein von dir gewähltes, angepinntes Abzeichen sind auf deinem öffentlichen Profil sichtbar. Es findet kein externes Profiling statt — alle Berechnungen basieren ausschließlich auf deiner Aktivität innerhalb der App. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
 
 ### 2.9 Standortdaten (lokale Buchhandlungssuche)
 
