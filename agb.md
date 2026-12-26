@@ -218,15 +218,17 @@ Die Plattform setzt diese Voraussetzung technisch durch eine automatisierte Inha
 
 ### 6.5 Meldepflicht und DSA-Konformität
 
-(9) Jeder Nutzer kann einzelne Nachrichten über die Meldefunktion (Long-Press auf die Nachricht) dem Anbieter melden. Meldekategorien: Betrug/Scam, Belästigung/Bedrohung, Explizite/anstößige Inhalte, Spam, Sonstiges.
+(9) Jeder Nutzer kann einzelne Nachrichten über die Meldefunktion (Long-Press auf die Nachricht) dem Anbieter melden. Meldekategorien: Betrug/Scam, Belästigung/Bedrohung, Explizite/anstößige Inhalte, Spam, Rechtswidriger Inhalt, Sonstiges. Bei „Rechtswidriger Inhalt“ ist eine Begründung erforderlich. Mit dem Absenden bestätigt der meldende Nutzer, dass seine Angaben nach bestem Wissen richtig und vollständig sind.
 
-(10) Gemäß Art. 16 der Verordnung (EU) 2022/2065 (Digital Services Act, DSA) wird dem meldenden Nutzer eine Meldungs-ID zur Rückverfolgung übermittelt. Der Anbieter prüft die Meldung unverzüglich, spätestens innerhalb von 24 Stunden.
+(10) Gemäß Art. 16 der Verordnung (EU) 2022/2065 (Digital Services Act, DSA) wird dem meldenden Nutzer eine Meldungs-ID zur Rückverfolgung übermittelt. Der Anbieter prüft die Meldung unverzüglich und teilt dem meldenden Nutzer das Ergebnis mit einem Hinweis im Macobu-Chat mit.
 
 (11) Bei begründeter Meldung kann der Anbieter folgende Maßnahmen ergreifen:
 1. Einzelne Nachricht löschen
 2. Den gemeldeten Nutzer verwarnen
 3. Den Chat einfrieren (nur lesbar, keine neuen Nachrichten)
 4. Den Account des gemeldeten Nutzers temporär oder dauerhaft sperren
+
+(11a) Entfernt der Anbieter einen Inhalt oder sperrt er die Chat- oder Tauschfunktion eines Nutzers, teilt er diesem Grund, Art und Dauer der Maßnahme im Macobu-Chat mit. Gegen eine Entscheidung können der meldende und der betroffene Nutzer innerhalb von sechs Monaten per E-Mail an support@macobu.de Beschwerde einlegen; der Anbieter prüft sie und teilt das Ergebnis mit.
 
 ### 6.6 Blockierungsfunktion
 

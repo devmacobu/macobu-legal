@@ -101,7 +101,7 @@ Macobu bietet einen privaten 1:1-Chat in zwei Varianten: (a) als **Tausch-Chat**
 Jede Nachricht wird **vor dem Speichern** automatisch auf unerlaubte Inhalte geprüft (externe Links, Telefonnummern, E-Mail-Adressen, Messenger-Einladungen). Nachrichten, die gegen die Filterregeln verstoßen, werden **nicht** gespeichert; ein anonymisiertes Protokoll des Filterverstoßes (Regelname, Zeitstempel, Nutzer-ID — kein Nachrichteninhalt) wird für Missbrauchs-Analysen gespeichert.
 
 **Meldungen und manuelle Prüfung:**
-Du kannst einzelne Nachrichten melden (Kategorien: Betrug, Belästigung, explizite Inhalte, Spam, Sonstiges). Gemeldete Nachrichten werden von Mitarbeitern des Anbieters eingesehen und bewertet. Die Meldung erhält eine eindeutige Meldungs-ID, die dem meldenden Nutzer zur Rückverfolgung mitgeteilt wird. Rechtsgrundlage: Art. 6 Abs. 1 lit. c DSGVO (rechtliche Verpflichtung nach DSA Art. 16) und Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an Plattformsicherheit).
+Du kannst einzelne Nachrichten melden (Kategorien: Betrug, Belästigung, explizite Inhalte, Spam, rechtswidrige Inhalte, Sonstiges). Gemeldete Nachrichten werden von Mitarbeitern des Anbieters eingesehen und bewertet. Die Meldung erhält eine eindeutige Meldungs-ID, die dem meldenden Nutzer zur Rückverfolgung mitgeteilt wird. Rechtsgrundlage: Art. 6 Abs. 1 lit. c DSGVO (rechtliche Verpflichtung nach DSA Art. 16) und Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an Plattformsicherheit).
 
 **Datenweitergabe an Behörden:**
 Bei begründetem Verdacht auf Straftaten (insbesondere Betrug, Bedrohung, Verbreitung illegaler Inhalte) sind wir gemäß § 138 StGB, § 10 Abs. 1 NetzDG sowie auf richterliche Anordnung verpflichtet bzw. berechtigt, Chat-Daten an zuständige Strafverfolgungsbehörden weiterzugeben. Wir geben keine Daten auf freiwilliger Basis ohne richterliche Anordnung weiter.
@@ -141,8 +141,9 @@ Macobu nutzt Firebase Cloud Messaging (FCM) für Push-Benachrichtigungen. Mit de
 
 Zur Sicherheit der Plattform und zur Erfüllung unserer Pflichten nach dem Digital Services Act (DSA) werden folgende Moderationsdaten verarbeitet:
 
-- **Meldungen:** Wenn ein Nutzer eine Nachricht oder einen Inhalt meldet, wird ein Meldungsdatensatz erstellt (Meldungstyp, gemeldeter Inhalt, meldende Nutzer-ID, Begründungskategorie, Zeitstempel, Bearbeitungsstatus). Gemeldete Inhalte werden für mindestens 30 Tage aufbewahrt — auch bei Account-Löschung des meldenden Nutzers.
+- **Meldungen:** Wenn ein Nutzer eine Nachricht oder einen Inhalt meldet, wird ein Meldungsdatensatz erstellt (Meldungstyp, gemeldeter Inhalt, meldende Nutzer-ID, Begründungskategorie, Zeitstempel, Bearbeitungsstatus und die Bestätigung, dass die Angaben nach bestem Wissen richtig sind). Gemeldete Inhalte werden für mindestens 30 Tage aufbewahrt — auch bei Account-Löschung des meldenden Nutzers.
 - **Sanktionen:** Verwarnungen, temporäre Chat- oder Account-Sperren, Sperren der Tauschfunktion und dauerhafte Sperren werden protokolliert (Nutzer-ID, Sanktionstyp, Begründung, Dauer, Zeitstempel). Diese Daten werden bis zur Löschung des betroffenen Accounts aufbewahrt.
+- **Hinweise im Macobu-Chat:** Über das Ergebnis deiner Meldung informieren wir dich mit einem persönlichen Hinweis im Macobu-Chat. Entfernen wir eine deiner Nachrichten oder sperren wir deine Chat- oder Tauschfunktion, nennen wir dort Grund, Art und Dauer der Maßnahme und wie du widersprechen kannst. Diese Hinweise sind 6 Monate sichtbar und werden bis zur Löschung deines Accounts gespeichert; sie sind Teil deines Datenexports.
 - **Missbrauchserkennung in der Tauschbörse:** Um Schein-Tausche und den Missbrauch von Knöpfen zu erkennen, werten wir vorhandene Tauschdaten automatisch aus: wie oft dieselben Accounts miteinander tauschen, ob ein Account Knöpfe von mehreren neu angelegten Accounts erhält, ob Sendungsnummern mehrfach oder in unplausibler Form verwendet werden und ob Sendungen lange ohne Empfangsbestätigung bleiben. Die Ergebnisse sehen nur Mitarbeiter des Anbieters; jeder Abruf wird protokolliert. Eine Auffälligkeit hat nie automatisch Folgen: Ein Mitarbeiter prüft den Einzelfall und kann die Tauschfunktion eines Accounts vorübergehend oder dauerhaft sperren (§ 9 AGB). Dafür werden keine zusätzlichen Daten gespeichert; die Auswertung nutzt die vorhandenen Tauschdaten innerhalb ihrer Speicherfristen.
 - **Benutzernamenänderung als Moderationsmaßnahme:** Der Anbieter kann festlegen, dass ein Nutzer beim nächsten Login einen neuen Benutzernamen wählen muss. Dieser Umstand wird in einem Flag protokolliert.
 - **Content Blocklist:** Bestimmte Inhalte (z.B. indizierte Medien) werden anhand ihrer ISBN in einer internen Sperrliste geführt. Diese Liste enthält keine personenbezogenen Daten der Nutzer.
@@ -294,6 +295,7 @@ Für E-Mails zu deinem Konto und für unser Support-Postfach nutzen wir die E-Ma
 | Einwilligungs-Zeitstempel | Bis zur Löschung des Accounts |
 | Knopftausch-Buchungsprotokoll (credit_transactions) | Bis zur Löschung des Accounts |
 | Moderations- und Sanktionsdaten | Bis zur Löschung des betroffenen Accounts; gemeldete Inhalte mindestens 30 Tage nach Meldung |
+| Hinweise im Macobu-Chat (Ergebnis einer Meldung, Maßnahmen) | Bis zur Löschung des Accounts; in der App 6 Monate sichtbar |
 
 ---
 

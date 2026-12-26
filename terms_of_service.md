@@ -218,15 +218,17 @@ The platform enforces this requirement technically via an automated content chec
 
 ### 6.5 Reporting Obligations and DSA Compliance
 
-(9) Any user may report individual messages via the report function (long-press on the message). Report categories: fraud/scam, harassment/threats, explicit/offensive content, spam, other.
+(9) Any user may report individual messages via the report function (long-press on the message). Report categories: fraud/scam, harassment/threats, explicit/offensive content, spam, illegal content, other. A justification is required for “illegal content”. By submitting a report, the reporting user confirms that the information provided is accurate and complete to the best of their knowledge.
 
-(10) Pursuant to Art. 16 of Regulation (EU) 2022/2065 (Digital Services Act, DSA), a report ID is communicated to the reporting user for tracking purposes. The Provider will review the report without undue delay, no later than within 24 hours.
+(10) Pursuant to Art. 16 of Regulation (EU) 2022/2065 (Digital Services Act, DSA), a report ID is communicated to the reporting user for tracking purposes. The Provider will review the report without undue delay and inform the reporting user of the outcome by a notice in the Macobu chat.
 
 (11) Where a report is substantiated, the Provider may take the following measures:
 1. Delete the individual message
 2. Issue a warning to the reported user
 3. Freeze the chat (read-only, no new messages)
 4. Temporarily or permanently suspend the reported user's account
+
+(11a) If the Provider removes content or suspends a user's chat or trade function, it informs that user of the reason, type and duration of the measure in the Macobu chat. The reporting user and the affected user may lodge a complaint against a decision by email to support@macobu.de within six months; the Provider will review the complaint and inform them of the outcome.
 
 ### 6.6 Blocking Feature
 

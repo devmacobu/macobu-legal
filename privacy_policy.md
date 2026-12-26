@@ -100,7 +100,7 @@ Macobu provides a private 1:1 chat in two variants: (a) as a **trade chat** betw
 Every message is automatically screened **before being stored** for prohibited content (external links, phone numbers, email addresses, messenger invitations). Messages that violate the filter rules are **not** stored; an anonymised log of the violation (rule name, timestamp, user ID — no message content) is stored for abuse analysis.
 
 **Reports and manual review:**
-You can report individual messages (categories: fraud/scam, harassment/threats, explicit content, spam, other). Reported messages are reviewed by members of the provider's staff. The report is assigned a unique report ID, which is communicated to the reporting user for tracking purposes. Legal basis: Art. 6(1)(c) GDPR (legal obligation under DSA Art. 16) and Art. 6(1)(f) GDPR (legitimate interest in platform security).
+You can report individual messages (categories: fraud/scam, harassment/threats, explicit content, spam, illegal content, other). Reported messages are reviewed by members of the provider's staff. The report is assigned a unique report ID, which is communicated to the reporting user for tracking purposes. Legal basis: Art. 6(1)(c) GDPR (legal obligation under DSA Art. 16) and Art. 6(1)(f) GDPR (legitimate interest in platform security).
 
 **Disclosure to authorities:**
 Where there is reasonable suspicion of criminal offences (in particular fraud, threats, distribution of illegal content), we are obliged or entitled under applicable law and upon judicial order to disclose chat data to competent law enforcement authorities. We do not voluntarily disclose data without a court order.
@@ -140,8 +140,9 @@ Macobu uses Firebase Cloud Messaging (FCM) for push notifications. With your exp
 
 To ensure platform safety and to fulfil our obligations under the Digital Services Act (DSA), the following moderation data is processed:
 
-- **Reports:** When a user reports a message or content, a report record is created (report type, reported content, reporting user ID, reason category, timestamp, processing status). Reported content is retained for at least 30 days — even if the reporting user deletes their account.
+- **Reports:** When a user reports a message or content, a report record is created (report type, reported content, reporting user ID, reason category, timestamp, processing status and the confirmation that the information is accurate to the best of the user's knowledge). Reported content is retained for at least 30 days — even if the reporting user deletes their account.
 - **Sanctions:** Warnings, temporary chat or account suspensions, suspensions of the trade function, and permanent bans are recorded (user ID, sanction type, reason, duration, timestamp). This data is retained until the affected user's account is deleted.
+- **Notices in the Macobu chat:** We inform you of the outcome of your report with a personal notice in the Macobu chat. If we remove one of your messages or suspend your chat or trade function, we state the reason, type and duration of the measure there and how you can object. These notices are visible for 6 months and are stored until your account is deleted; they are part of your data export.
 - **Abuse detection in the trade exchange:** To detect sham trades and misuse of buttons (Knöpfe), we automatically analyse existing trade data: how often the same accounts trade with each other, whether an account receives buttons from several newly created accounts, whether tracking numbers are used more than once or in an implausible form, and whether shipments remain without confirmed receipt for a long time. Only the Provider's staff can see the results; every access is logged. A conspicuous result never has automatic consequences: a staff member reviews the individual case and may suspend an account's trade function temporarily or permanently (§ 9 of the Terms of Service). No additional data is stored for this; the analysis uses the existing trade data within its retention periods.
 - **Forced username change:** The Provider may require a user to choose a new username at their next login as a moderation measure. This action is logged via a flag on the user's profile.
 - **Content blocklist:** Certain content (e.g. media listed on the youth protection index) is maintained in an internal blocklist based on ISBN. This list contains no personal data of any users.
@@ -293,6 +294,7 @@ We use IONOS e-mail services for e-mails about your account and for our support 
 | Consent timestamp | Until account deletion |
 | Button Exchange transaction log (credit_transactions) | Until account deletion |
 | Moderation and sanctions data | Until the affected user's account is deleted; reported content at least 30 days after the report |
+| Notices in the Macobu chat (outcome of a report, measures) | Until your account is deleted; visible in the app for 6 months |
 
 ---
 
