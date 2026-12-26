@@ -8,7 +8,7 @@ Germany
 
 E-Mail: support@macobu.de
 
-**Last updated:** 25 December 2026
+**Last updated:** 26 December 2026
 
 ---
 
@@ -134,7 +134,7 @@ When you tap "Local stores nearby" in the wish list, the app requests your GPS l
 
 ### 2.10 Push Notifications
 
-Macobu uses Firebase Cloud Messaging (FCM) for push notifications. With your explicit consent, a device token (FCM token) is stored to deliver notifications about trade activity (e.g. new trade request, trade confirmed, parcel shipped), new chat messages and messages from the Macobu team. Notifications about chat messages contain the sender's username and the beginning of the message (up to about 120 characters). The title and text of a notification are transmitted to your device via Firebase Cloud Messaging (Google) (see 3.8). You can withdraw your consent at any time by disabling push notifications in your device settings or by logging out of the app. Legal basis: Art. 6(1)(a) GDPR.
+Macobu uses Firebase Cloud Messaging (FCM) for push notifications. With your explicit consent, a device token (FCM token) is stored to deliver notifications about trade activity (e.g. new trade request, trade confirmed, parcel shipped), new chat messages and messages from the Macobu team. Notifications about chat messages contain the sender's username and the beginning of the message (up to about 120 characters). The title and text of a notification are transmitted to your device via Firebase Cloud Messaging (Google) (see 3.8). The app asks you explicitly before setting up whether you want to allow notifications. You can withdraw your consent at any time by turning off the "Push notifications" switch in the app's settings, disabling push notifications in your device settings or logging out of the app. Legal basis: Art. 6(1)(a) GDPR.
 
 ### 2.11 Moderation and Sanctions Data
 
